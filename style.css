@@ -1,0 +1,124 @@
+/* Basic reset for margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Overall body styling with Gradient */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to right, #2c3e50, #1a1a1a);
+    color: #ecf0f1;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+#references ul li a{
+color: #1abc9c;
+list-style:none;
+}
+/* Header Styling with Gradient */
+header {
+    background: linear-gradient(to right, #2c3e50, #34495e);
+    color: #ecf0f1;
+    padding: 20px 0;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #ecf0f1;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Navigation Styling */
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav ul li {
+    margin-right: 30px;
+}
+
+nav ul li:last-child {
+    margin-right: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #1abc9c;
+    font-size: 18px;
+    font-weight: bold;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #16a085;
+    transform: scale(1.1);
+}
+
+/* Main content container */
+.main_content {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #34495e;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    border: 1px solid #7f8c8d;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.main_content:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
+}
+
+.main_content h1 {
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: #ecf0f1;
+    margin-bottom: 20px;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+.main_content p {
+    font-size: 1rem;
+    color: #bdc3c7;
+    margin-bottom: 20px;
+    text-align: justify;
+    line-height: 1.8;
+}
+
+/* Link Hover Effect inside .main_content */
+.main_content a:hover {
+    text-decoration: underline;
+    color: #16a085;
+}
+
+/* Responsive Design: Mobile view */
+@media screen and (max-width: 768px) {
+    .main_content {
+        padding: 20px;
+        max-width: 100%;
+    }
+
+    .main_content h1 {
+        font-size: 1.8rem;
+    }
+
+    .main_content p {
+        font-size: 0.9rem;
+    }
+}
